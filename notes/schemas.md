@@ -1,0 +1,1 @@
+The schema `raw` holds source data exactly as loaded and is never modified; `analytics` holds everything derived from it (views, materialized views, helper tables), so it can be dropped and rebuilt safely.
